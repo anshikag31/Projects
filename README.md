@@ -3,7 +3,15 @@
 ## SurakshaNaksha - An AI-powered urban safety and violence prevention initiative focused on women's safety.
 
 ### Read the SurakshaNaksha Proposal - [00-SurakshaNaksha.md](https://github.com/anshikag31/Projects/blob/main/00-SurakshaNaksha.md)
+## Concept Video - https://video.pictory.ai/20261221130457007999840723f534829b73995a8b99aaffb/20261221133608131xlbnHIUEhLvyfjH
 
+**A Safer City, Mapped – Introducing SurakshaNaksha**
+
+This concept video presents the vision behind SurakshaNaksha, an AI-powered urban safety and violence prevention initiative focused initially on women's safety in India.
+
+It illustrates the proposed mobile application experience, including contextual safety mapping, time-sensitive route insights, anonymous community reporting and the potential use of aggregated data to support more informed urban planning.
+
+**Project Status:** Early-stage conceptual initiative. The visuals and interfaces presented are illustrative representations of the proposed solution and do not represent a currently operational application.
 
 
 

@@ -1,4 +1,4 @@
-## New Project - Featured Initiative
+## New Project - SurakshaNaksha - Featured Initiative
 
 ## SurakshaNaksha - An AI-powered urban safety and violence prevention initiative focused on women's safety.
 

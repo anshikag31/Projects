@@ -3,7 +3,7 @@
 ## SurakshaNaksha - An AI-powered urban safety and violence prevention initiative focused on women's safety.
 
 ### Read the SurakshaNaksha Proposal - [00-SurakshaNaksha.md](https://github.com/anshikag31/Projects/blob/main/00-SurakshaNaksha.md)
-## Concept Video - https://video.pictory.ai/20261221130457007999840723f534829b73995a8b99aaffb/20261221133608131xlbnHIUEhLvyfjH
+## Concept Video - [https://video.pictory.ai/20261221130457007999840723f534829b73995a8b99aaffb/20261221133608131xlbnHIUEhLvyfjH](https://app.pictory.ai/motion-studio/20261221130457007999840723f534829b73995a8b99aaffb/preview)
 
 
 

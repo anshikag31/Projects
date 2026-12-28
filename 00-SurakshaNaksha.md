@@ -1,6 +1,6 @@
 # SurakshaNaksha
 
-## Concept Video - https://video.pictory.ai/20261221130457007999840723f534829b73995a8b99aaffb/20261221133608131xlbnHIUEhLvyfjH
+## Concept Video - https://app.pictory.ai/motion-studio/20261221130457007999840723f534829b73995a8b99aaffb/preview
 
 **A Safer City, Mapped – Introducing SurakshaNaksha**
 
@@ -13,7 +13,7 @@ It illustrates the proposed mobile application experience, including contextual 
 
 ### AI-Powered Urban Safety and Violence Prevention Initiative
 
-**Tagline:** Safer journeys. Freer lives. More inclusive cities.
+**Tagline:** Safer Mobility. Informed Communities. More Inclusive Cities.
 
 **Project Status:** Conceptualisation and Research Planning  
 **Initial Focus:** Women's safety in Indian cities  
